@@ -1,0 +1,13 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it as below."
+title: "docker-multi-stage-builds"
+abstract: "A collection of optimized Docker multi-stage build templates for various languages and frameworks."
+type: software
+authors:
+  - family-names: "Aghayev"
+    given-names: "Rasim"
+repository-code: "https://github.com/RasimAghayev/docker-multi-stage-builds"
+license: MIT
+version: "0.1.0"
+date-released: "2026-12-15"
+keywords: []
